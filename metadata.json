@@ -1,0 +1,5 @@
+{
+  "name": "OnAir Connect",
+  "description": "Professional message management system for TV/Streaming production. Features multi-source aggregation, status workflow, segment-specific logic (Owarai-ka ranking), and on-air broadcast display modes.",
+  "requestFramePermissions": []
+}
